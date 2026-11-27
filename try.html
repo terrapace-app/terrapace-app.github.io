@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var d=document.documentElement,q=matchMedia('(prefers-reduced-motion: reduce)').matches||/[?&]static\b/.test(location.search)||(function(c){return !!c&&(c.saveData||/^(slow-2g|2g|3g)$/.test(c.effectiveType||''))})(navigator.connection);d.dataset.mode=q?'static':'full';})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090A0F">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:site_name" content="TerraPace">
+<meta property="og:image" content="/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Try TerraPace in your browser</title>
+<meta name="description" content="Use the real TerraPace app in your browser: create a race plan, import a GPX course, see adaptive splits with reasons, and export a course for Garmin Connect.">
+<meta property="og:title" content="Try TerraPace in your browser">
+</head>
+<body class="page-sub">
+<div class="backdrop" aria-hidden="true"><i class="bd bd-day"></i><i class="bd bd-dawn"></i><i class="bd bd-dusk"></i></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" data-nav>
+<a class="brand" href="/index.html" aria-label="TerraPace home">
+<svg class="brand-mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M5 23 L13 9 L18.5 18 L21.5 13 L27 23" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24.5" cy="7.5" r="2.4" fill="#00E676"/></svg>
+<span>Terra<b>Pace</b></span>
+</a>
+<nav aria-label="Main">
+<a href="/index.html#features" data-navlink>Features</a>
+<a href="/case-study.html" data-navlink>Case study</a>
+<a href="https://github.com/terrapace-app/terrapace" data-navlink rel="noopener">GitHub</a>
+<a class="nav-cta" href="/try.html">Try it</a>
+</nav>
+</header>
+<main id="main" class="sub">
+<section class="sub-hero" data-m="up">
+<p class="eyebrow">Live demo</p>
+<h1>Try TerraPace in your browser.</h1>
+<p class="lede">This is the real app, built for the web from the same code as the Android version. Make a plan, import a sample course, and watch the splits adapt.</p>
+</section>
+<section class="demo">
+<figure class="phone phone-live" data-m="scale">
+<iframe src="/demo/" title="TerraPace app demo" loading="lazy" allow="geolocation" data-demo-frame></iframe>
+</figure>
+<div class="demo-notes" data-m="up">
+<a class="btn btn-primary demo-open" href="/demo/" target="_blank" rel="noopener">Open the demo full screen</a>
+<h2>Try this</h2>
+<ol>
+<li>Tap <b>Create a race plan</b>, pick <b>Half</b>, set a goal time.</li>
+<li>Download a sample course below, then tap <b>Import GPX file</b>.</li>
+<li>Add a temperature and humidity, then open <b>Splits</b> and tap any row to see why it changed.</li>
+<li>Switch <b>My goal time is…</b> to <b>A flat-road time</b> to predict the course instead.</li>
+<li>Tap <b>Export for Garmin</b> to download a GPX or FIT course.</li>
+</ol>
+<h3>Sample courses</h3>
+<ul class="samples">
+<li><a href="/assets/samples/rolling-hills-10k.gpx" download>Rolling Hills 10K <span>+94 m</span></a></li>
+<li><a href="/assets/samples/hilly-half-marathon.gpx" download>Hilly Half Marathon <span>+99 m</span></a></li>
+<li><a href="/assets/samples/mountain-trail-15k.gpx" download>Mountain Trail 15K <span>+898 m · up to 2,350 m</span></a></li>
+</ul>
+<p class="small">Sample courses are synthetic, made for testing — not real races. Your plans stay in this browser's local storage. Run mode asks for your location and works best on a phone outdoors. The Android app adds sharing GPX files straight into TerraPace and keeps the screen on during runs.</p>
+</div>
+</section>
+<section class="recording" aria-labelledby="rec-title">
+<div class="section-head" data-m="up">
+<p class="eyebrow">Prefer to watch?</p>
+<h2 id="rec-title">From GPX file to race plan in 18 seconds.</h2>
+<p>A screen recording of the same flow: a 1:45 half-marathon plan, the hilly sample course, 18&nbsp;°C and 70&nbsp;% humidity, splits with reasons, and the Garmin export.</p>
+</div>
+<figure class="phone phone-video" data-m="scale">
+<video data-demo controls playsinline muted preload="none" poster="/assets/video/demo-poster.webp" width="390" height="844">
+<source src="/assets/video/demo.mp4" type="video/mp4">
+        Your browser can't play this video.
+      </video>
+</figure>
+</section>
+</main>
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-brand">
+<a class="brand" href="/index.html" aria-label="TerraPace home">
+<svg class="brand-mark" viewBox="0 0 32 32" width="24" height="24" aria-hidden="true"><path d="M5 23 L13 9 L18.5 18 L21.5 13 L27 23" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24.5" cy="7.5" r="2.4" fill="#00E676"/></svg>
+<span>Terra<b>Pace</b></span>
+</a>
+<p>Race splits that fit the course.</p>
+</div>
+<nav class="footer-links" aria-label="Footer">
+<a href="/index.html#features">Features</a>
+<a href="/try.html">Try it in your browser</a>
+<a href="/case-study.html">Case study</a>
+<a href="https://github.com/terrapace-app/terrapace" rel="noopener">Source on GitHub</a>
+<a href="/testers.html">Android testers</a>
+<a href="/privacy.html">Privacy policy</a>
+<a href="/credits.html">Credits</a>
+<a href="mailto:terrapaceapp@gmail.com">terrapaceapp@gmail.com</a>
+</nav>
+</div>
+<p class="legal">TerraPace gives pacing estimates, not medical advice. TerraPace is not affiliated with or endorsed by Garmin Ltd. Garmin and Garmin Connect are trademarks of Garmin Ltd. Google Play is a trademark of Google LLC. © 2026 TerraPace.</p>
+</footer>
+<script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
